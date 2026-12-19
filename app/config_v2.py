@@ -1,0 +1,23 @@
+class ADMConfigV2:
+
+    MODEL_NAME = "ADM-LLM"
+    VERSION = "0.2.0"
+
+    TOKENIZER_TYPE = "byte_level_bpe"
+    VOCAB_SIZE = 512
+
+    EMBEDDING_DIM = 128
+    CONTEXT_LENGTH = 256
+
+    NUM_HEADS = 4
+    NUM_LAYERS = 4
+    FF_DIM = 512
+
+    LEARNING_RATE = 0.0005
+    BATCH_SIZE = 4
+    SEQUENCE_LENGTH = 64
+
+    TRAINING_STEPS = 5000
+    MAX_GRAD_NORM = 1.0
+
+    SEED = 42

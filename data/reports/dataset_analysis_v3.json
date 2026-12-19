@@ -1,0 +1,15 @@
+{
+    "characters": 6881,
+    "size_kb": 6.72,
+    "total_words": 957,
+    "unique_words": 219,
+    "total_tokens": 2206,
+    "vocabulary_size": 512,
+    "used_vocabulary": 235,
+    "total_lines": 184,
+    "duplicate_lines": 36,
+    "questions": 36,
+    "answers": 36,
+    "parameters": 955648,
+    "tokens_per_parameter": 0.002308
+}

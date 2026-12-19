@@ -1,0 +1,18 @@
+class ADMConfig:
+
+    MODEL_NAME = "ADM-LLM"
+    VERSION = "0.1.0"
+
+    EMBEDDING_DIM = 64
+    CONTEXT_LENGTH = 128
+
+    NUM_HEADS = 4
+    NUM_LAYERS = 2
+
+    FF_DIM = 256
+
+    LEARNING_RATE = 0.001
+    BATCH_SIZE = 8
+    EPOCHS = 100
+
+    SEED = 42

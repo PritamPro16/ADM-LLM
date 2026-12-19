@@ -1,0 +1,14 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.log
+.vscode/
+checkpoints/
+data/raw/
+data/corpus_v3/
+data/processed/
+data/knowledge/
+data/instructions/

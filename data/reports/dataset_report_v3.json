@@ -1,0 +1,10 @@
+{
+    "model": "ADM-LLM",
+    "version": "0.3.0",
+    "source_files": 8,
+    "unique_paragraphs": 42407,
+    "characters": 1000000,
+    "words": 180245,
+    "size_bytes": 1017378,
+    "target_reached": true
+}
